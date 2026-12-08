@@ -1,0 +1,41 @@
+# Environment variables (never commit real secrets)
+.env
+.env.local
+.env.*.local
+
+# Python / Backend
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+*.db
+*.sqlite
+*.sqlite3
+
+# Runtime uploaded documents, attachments, and generated vector indexes
+backend/data/uploads/*.pdf
+backend/data/grievance_attachments/*
+!backend/data/grievance_attachments/.gitkeep
+backend/data/cooperative_documents/*
+!backend/data/cooperative_documents/.gitkeep
+backend/data/faiss_index/*.faiss
+backend/data/metadata/*.json
+backend/data/**/*.tmp
+*.log
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
